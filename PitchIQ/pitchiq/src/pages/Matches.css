@@ -1,0 +1,70 @@
+.match-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.match-filters input {
+  padding: 12px 16px;
+  min-width: 260px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-family: inherit;
+  outline: none;
+}
+
+.match-filters input:focus {
+  border-color: var(--green);
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  background: var(--card);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  color: var(--lime);
+}
+
+.filter-btn.active {
+  background: var(--green);
+  color: #06220f;
+  border-color: var(--green);
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.no-match {
+  text-align: center;
+  color: var(--muted);
+  padding: 60px 0;
+}
+
+@media (max-width: 900px) {
+  .match-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .match-grid { grid-template-columns: 1fr; }
+}

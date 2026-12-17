@@ -1,0 +1,72 @@
+.match-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.match-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+
+.match-tag {
+  display: inline-block;
+  background: rgba(163, 230, 53, 0.12);
+  color: var(--lime);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.match-teams {
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.match-teams span {
+  color: var(--green);
+  font-size: 0.9rem;
+}
+
+.match-venue {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 6px 0 16px;
+}
+
+.match-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  background: #0b140f;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+}
+
+.match-stats strong {
+  display: block;
+  color: var(--lime);
+  font-size: 1.15rem;
+}
+
+.match-stats small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.match-result {
+  margin: 14px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.match-btn {
+  width: 100%;
+  padding: 9px;
+  font-size: 0.9rem;
+}

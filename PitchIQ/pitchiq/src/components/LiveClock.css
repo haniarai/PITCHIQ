@@ -1,0 +1,30 @@
+.clock {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 20px;
+  margin-bottom: 20px;
+}
+
+.clock small {
+  color: var(--muted);
+}
+
+.clock strong {
+  color: var(--lime);
+  font-variant-numeric: tabular-nums;
+}
+
+.clock-btn {
+  background: transparent;
+  border: 1px solid var(--green);
+  color: var(--green);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}

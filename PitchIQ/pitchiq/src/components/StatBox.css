@@ -1,0 +1,24 @@
+.stat-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px 20px;
+  text-align: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.stat-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+}
+
+.stat-box h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--lime);
+}
+
+.stat-box p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
